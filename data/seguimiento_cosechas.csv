@@ -1,95 +1,96 @@
 sucursal,mes,n_creditos,monto_colocado,cosecha_pct,metaliado
 Cancún,2026-07,35,3269203.08,78.1,Nacional
 Cancún,2026-08,30,2404455.45,88.6,Nacional
-Cancún,2026-09,31,2784987.9,80.9,Nacional
-Cancún,2026-10,28,3038359.34,90.8,Nacional
+Cancún,2026-09,31,2784987.9,81.1,Nacional
+Cancún,2026-10,28,3038359.34,91.8,Nacional
 Cancún,2026-11,21,1584330.01,100.0,Nacional
-Cancún,2026-12,7,705159.46,100.0,Nacional
+Cancún,2026-12,8,753879.78,100.0,Nacional
 Cozumel,2026-07,18,1404987.0,89.9,Nacional
-Cozumel,2026-08,14,1337710.09,88.4,Nacional
-Cozumel,2026-09,13,1179181.77,84.4,Nacional
+Cozumel,2026-08,14,1337710.09,88.9,Nacional
+Cozumel,2026-09,13,1179181.77,81.4,Nacional
 Cozumel,2026-10,7,565509.43,92.1,Nacional
 Cozumel,2026-11,15,1484185.39,93.7,Nacional
 Cozumel,2026-12,6,395139.84,100.0,Nacional
 Fresnillo,2026-07,16,1661581.86,87.5,Nacional
 Fresnillo,2026-08,15,1282012.16,88.1,Nacional
 Fresnillo,2026-09,16,1278488.01,91.9,Nacional
-Fresnillo,2026-10,14,1609976.74,100.0,Nacional
-Fresnillo,2026-11,14,1161561.62,99.6,Nacional
+Fresnillo,2026-10,14,1609976.74,99.8,Nacional
+Fresnillo,2026-11,14,1161561.62,100.0,Nacional
 Fresnillo,2026-12,4,434788.16,100.0,Nacional
 Guadalajara,2026-07,11,1122183.46,97.0,Nacional
 Guadalajara,2026-08,17,1332802.63,71.5,Nacional
 Guadalajara,2026-09,14,1285273.26,68.3,Nacional
 Guadalajara,2026-10,14,1578745.48,72.6,Nacional
 Guadalajara,2026-11,12,1141387.99,95.0,Nacional
+Guadalajara,2026-12,1,76216.32,100.0,Nacional
 Irapuato,2026-07,41,3710053.19,85.8,Nacional
 Irapuato,2026-08,24,2786030.35,77.7,Nacional
-Irapuato,2026-09,15,1551037.8,89.5,Nacional
+Irapuato,2026-09,15,1551037.8,89.6,Nacional
 Irapuato,2026-10,24,2499191.09,94.5,Nacional
-Irapuato,2026-11,18,1421733.49,100.0,Nacional
-Irapuato,2026-12,6,504000.53,100.0,Nacional
+Irapuato,2026-11,18,1421733.49,99.7,Nacional
+Irapuato,2026-12,8,709125.97,100.0,Nacional
 Morelia,2026-07,25,2182398.63,86.0,Nacional
 Morelia,2026-08,27,2405798.23,78.8,Nacional
-Morelia,2026-09,29,2279535.05,83.2,Nacional
-Morelia,2026-10,37,2993001.33,84.5,Nacional
+Morelia,2026-09,29,2279535.05,81.9,Nacional
+Morelia,2026-10,37,2993001.33,82.6,Nacional
 Morelia,2026-11,25,2259924.51,93.4,Nacional
-Morelia,2026-12,8,626826.77,100.0,Nacional
+Morelia,2026-12,9,687358.08,100.0,Nacional
 Motul,2026-07,35,2324305.79,85.6,Nacional
-Motul,2026-08,23,1821613.7,88.3,Nacional
+Motul,2026-08,23,1821613.7,89.0,Nacional
 Motul,2026-09,23,1482646.9,76.9,Nacional
-Motul,2026-10,27,1893494.52,89.7,Nacional
+Motul,2026-10,27,1893494.52,89.9,Nacional
 Motul,2026-11,33,2314661.16,96.5,Nacional
 Motul,2026-12,12,894380.67,100.0,Nacional
-Mérida,2026-07,11,729169.05,69.0,Nacional
+Mérida,2026-07,11,729169.05,69.4,Nacional
 Mérida,2026-08,9,570437.22,63.8,Nacional
-Mérida,2026-09,7,470490.78,76.2,Nacional
+Mérida,2026-09,7,470490.78,76.0,Nacional
 Mérida,2026-10,13,806064.44,60.9,Nacional
-Mérida,2026-11,10,616066.98,100.0,Nacional
+Mérida,2026-11,10,616066.98,99.6,Nacional
 Mérida,2026-12,2,90867.84,100.0,Nacional
 Pachuca,2026-07,16,1003886.82,85.6,Nacional
-Pachuca,2026-08,12,862629.32,94.2,Nacional
+Pachuca,2026-08,12,862629.32,93.7,Nacional
 Pachuca,2026-09,6,435614.84,100.0,Nacional
 Pachuca,2026-10,16,960615.25,95.4,Nacional
 Pachuca,2026-11,10,786109.97,100.0,Nacional
-Pachuca,2026-12,3,159761.38,100.0,Nacional
+Pachuca,2026-12,4,260076.05,100.0,Nacional
 Playa del Carmen,2026-07,18,1465260.36,81.9,Nacional
 Playa del Carmen,2026-08,12,1200662.79,78.0,Nacional
-Playa del Carmen,2026-09,13,993497.76,84.1,Nacional
+Playa del Carmen,2026-09,13,993497.76,86.0,Nacional
 Playa del Carmen,2026-10,13,943312.95,89.7,Nacional
 Playa del Carmen,2026-11,12,965660.38,98.5,Nacional
 Playa del Carmen,2026-12,4,235629.23,100.0,Nacional
 Salamanca,2026-07,47,6084053.82,82.1,Nacional
-Salamanca,2026-08,53,6892247.32,78.3,Nacional
-Salamanca,2026-09,47,5688412.13,89.5,Nacional
+Salamanca,2026-08,53,6892247.32,77.8,Nacional
+Salamanca,2026-09,47,5688412.13,90.1,Nacional
 Salamanca,2026-10,41,5952204.47,94.5,Nacional
 Salamanca,2026-11,48,5929512.98,100.0,Nacional
-Salamanca,2026-12,20,2140263.44,100.0,Nacional
+Salamanca,2026-12,22,2286735.44,100.0,Nacional
 San Juan del Río,2026-07,18,1400395.41,90.2,Nacional
 San Juan del Río,2026-08,16,1228667.75,90.5,Nacional
-San Juan del Río,2026-09,17,1357712.52,91.8,Nacional
-San Juan del Río,2026-10,20,1677916.6,100.0,Nacional
-San Juan del Río,2026-11,14,972591.68,99.5,Nacional
+San Juan del Río,2026-09,17,1357712.52,93.4,Nacional
+San Juan del Río,2026-10,20,1677916.6,99.7,Nacional
+San Juan del Río,2026-11,14,972591.68,100.0,Nacional
 San Juan del Río,2026-12,7,464791.87,100.0,Nacional
 Tequisquiapan,2026-07,12,1253297.82,90.0,Nacional
-Tequisquiapan,2026-08,10,564815.23,89.4,Nacional
+Tequisquiapan,2026-08,10,564815.23,89.5,Nacional
 Tequisquiapan,2026-09,12,901341.97,95.2,Nacional
 Tequisquiapan,2026-10,13,1025288.53,95.9,Nacional
 Tequisquiapan,2026-11,10,787277.35,100.0,Nacional
 Tequisquiapan,2026-12,4,202889.17,100.0,Nacional
 Valladolid,2026-07,11,755661.22,90.9,Nacional
 Valladolid,2026-08,16,894909.34,84.5,Nacional
-Valladolid,2026-09,16,1054886.71,88.0,Nacional
+Valladolid,2026-09,16,1054886.71,86.3,Nacional
 Valladolid,2026-10,9,565736.65,86.8,Nacional
 Valladolid,2026-11,5,318091.1,100.0,Nacional
 Valladolid,2026-12,2,181873.49,100.0,Nacional
 Valle de Toluca,2026-07,33,2103991.77,89.0,Nacional
 Valle de Toluca,2026-08,35,2281603.39,81.1,Nacional
 Valle de Toluca,2026-09,22,1341346.44,91.0,Nacional
-Valle de Toluca,2026-10,20,1475218.22,95.8,Nacional
+Valle de Toluca,2026-10,20,1475218.22,95.9,Nacional
 Valle de Toluca,2026-11,23,1600651.21,100.0,Nacional
 Valle de Toluca,2026-12,8,490163.95,100.0,Nacional
 Zinacantepec,2026-07,24,1956643.13,92.8,Nacional
-Zinacantepec,2026-08,20,2178328.26,92.9,Nacional
+Zinacantepec,2026-08,20,2178328.26,93.7,Nacional
 Zinacantepec,2026-09,18,1703447.52,98.6,Nacional
 Zinacantepec,2026-10,23,2265455.57,98.0,Nacional
 Zinacantepec,2026-11,15,1405573.65,100.0,Nacional
@@ -97,125 +98,126 @@ Zinacantepec,2026-12,7,528356.91,100.0,Nacional
 TOTAL,2026-07,371,32427072.41,85.5,Nacional
 TOTAL,2026-08,333,30044723.23,82.6,Nacional
 TOTAL,2026-09,299,25787901.36,86.8,Nacional
-TOTAL,2026-10,319,29850090.61,91.4,Nacional
+TOTAL,2026-10,319,29850090.61,91.3,Nacional
 TOTAL,2026-11,285,24749319.47,98.4,Nacional
-TOTAL,2026-12,100,8054892.71,100.0,Nacional
+TOTAL,2026-12,108,8692272.77,100.0,Nacional
 Guadalajara,2026-07,11,1122183.46,97.0,Adan
 Guadalajara,2026-08,17,1332802.63,71.5,Adan
 Guadalajara,2026-09,14,1285273.26,68.3,Adan
 Guadalajara,2026-10,14,1578745.48,72.6,Adan
 Guadalajara,2026-11,12,1141387.99,95.0,Adan
+Guadalajara,2026-12,1,76216.32,100.0,Adan
 Motul,2026-07,35,2324305.79,85.6,Adan
-Motul,2026-08,23,1821613.7,88.3,Adan
+Motul,2026-08,23,1821613.7,89.0,Adan
 Motul,2026-09,23,1482646.9,76.9,Adan
-Motul,2026-10,27,1893494.52,89.7,Adan
+Motul,2026-10,27,1893494.52,89.9,Adan
 Motul,2026-11,33,2314661.16,96.5,Adan
 Motul,2026-12,12,894380.67,100.0,Adan
-Mérida,2026-07,11,729169.05,69.0,Adan
+Mérida,2026-07,11,729169.05,69.4,Adan
 Mérida,2026-08,9,570437.22,63.8,Adan
-Mérida,2026-09,7,470490.78,76.2,Adan
+Mérida,2026-09,7,470490.78,76.0,Adan
 Mérida,2026-10,13,806064.44,60.9,Adan
-Mérida,2026-11,10,616066.98,100.0,Adan
+Mérida,2026-11,10,616066.98,99.6,Adan
 Mérida,2026-12,2,90867.84,100.0,Adan
 San Juan del Río,2026-07,18,1400395.41,90.2,Adan
 San Juan del Río,2026-08,16,1228667.75,90.5,Adan
-San Juan del Río,2026-09,17,1357712.52,91.8,Adan
-San Juan del Río,2026-10,20,1677916.6,100.0,Adan
-San Juan del Río,2026-11,14,972591.68,99.5,Adan
+San Juan del Río,2026-09,17,1357712.52,93.4,Adan
+San Juan del Río,2026-10,20,1677916.6,99.7,Adan
+San Juan del Río,2026-11,14,972591.68,100.0,Adan
 San Juan del Río,2026-12,7,464791.87,100.0,Adan
 Tequisquiapan,2026-07,12,1253297.82,90.0,Adan
-Tequisquiapan,2026-08,10,564815.23,89.4,Adan
+Tequisquiapan,2026-08,10,564815.23,89.5,Adan
 Tequisquiapan,2026-09,12,901341.97,95.2,Adan
 Tequisquiapan,2026-10,13,1025288.53,95.9,Adan
 Tequisquiapan,2026-11,10,787277.35,100.0,Adan
 Tequisquiapan,2026-12,4,202889.17,100.0,Adan
 TOTAL,2026-07,87,6829351.53,87.5,Adan
-TOTAL,2026-08,75,5518336.53,82.3,Adan
-TOTAL,2026-09,73,5497465.43,81.5,Adan
+TOTAL,2026-08,75,5518336.53,82.5,Adan
+TOTAL,2026-09,73,5497465.43,81.9,Adan
 TOTAL,2026-10,87,6981509.57,85.9,Adan
 TOTAL,2026-11,79,5831985.16,97.6,Adan
-TOTAL,2026-12,25,1652929.55,100.0,Adan
+TOTAL,2026-12,26,1729145.87,100.0,Adan
 Cancún,2026-07,35,3269203.08,78.1,Jessy
 Cancún,2026-08,30,2404455.45,88.6,Jessy
-Cancún,2026-09,31,2784987.9,80.9,Jessy
-Cancún,2026-10,28,3038359.34,90.8,Jessy
+Cancún,2026-09,31,2784987.9,81.1,Jessy
+Cancún,2026-10,28,3038359.34,91.8,Jessy
 Cancún,2026-11,21,1584330.01,100.0,Jessy
-Cancún,2026-12,7,705159.46,100.0,Jessy
+Cancún,2026-12,8,753879.78,100.0,Jessy
 Cozumel,2026-07,18,1404987.0,89.9,Jessy
-Cozumel,2026-08,14,1337710.09,88.4,Jessy
-Cozumel,2026-09,13,1179181.77,84.4,Jessy
+Cozumel,2026-08,14,1337710.09,88.9,Jessy
+Cozumel,2026-09,13,1179181.77,81.4,Jessy
 Cozumel,2026-10,7,565509.43,92.1,Jessy
 Cozumel,2026-11,15,1484185.39,93.7,Jessy
 Cozumel,2026-12,6,395139.84,100.0,Jessy
 Playa del Carmen,2026-07,18,1465260.36,81.9,Jessy
 Playa del Carmen,2026-08,12,1200662.79,78.0,Jessy
-Playa del Carmen,2026-09,13,993497.76,84.1,Jessy
+Playa del Carmen,2026-09,13,993497.76,86.0,Jessy
 Playa del Carmen,2026-10,13,943312.95,89.7,Jessy
 Playa del Carmen,2026-11,12,965660.38,98.5,Jessy
 Playa del Carmen,2026-12,4,235629.23,100.0,Jessy
 Valladolid,2026-07,11,755661.22,90.9,Jessy
 Valladolid,2026-08,16,894909.34,84.5,Jessy
-Valladolid,2026-09,16,1054886.71,88.0,Jessy
+Valladolid,2026-09,16,1054886.71,86.3,Jessy
 Valladolid,2026-10,9,565736.65,86.8,Jessy
 Valladolid,2026-11,5,318091.1,100.0,Jessy
 Valladolid,2026-12,2,181873.49,100.0,Jessy
 TOTAL,2026-07,82,6895111.66,82.7,Jessy
-TOTAL,2026-08,72,5837737.67,85.8,Jessy
-TOTAL,2026-09,73,6012554.14,83.4,Jessy
-TOTAL,2026-10,57,5112918.37,90.3,Jessy
+TOTAL,2026-08,72,5837737.67,85.9,Jessy
+TOTAL,2026-09,73,6012554.14,82.9,Jessy
+TOTAL,2026-10,57,5112918.37,90.9,Jessy
 TOTAL,2026-11,53,4352266.88,97.5,Jessy
-TOTAL,2026-12,19,1517802.02,100.0,Jessy
+TOTAL,2026-12,20,1566522.34,100.0,Jessy
 Fresnillo,2026-07,16,1661581.86,87.5,Jessica
 Fresnillo,2026-08,15,1282012.16,88.1,Jessica
 Fresnillo,2026-09,16,1278488.01,91.9,Jessica
-Fresnillo,2026-10,14,1609976.74,100.0,Jessica
-Fresnillo,2026-11,14,1161561.62,99.6,Jessica
+Fresnillo,2026-10,14,1609976.74,99.8,Jessica
+Fresnillo,2026-11,14,1161561.62,100.0,Jessica
 Fresnillo,2026-12,4,434788.16,100.0,Jessica
 Irapuato,2026-07,41,3710053.19,85.8,Jessica
 Irapuato,2026-08,24,2786030.35,77.7,Jessica
-Irapuato,2026-09,15,1551037.8,89.5,Jessica
+Irapuato,2026-09,15,1551037.8,89.6,Jessica
 Irapuato,2026-10,24,2499191.09,94.5,Jessica
-Irapuato,2026-11,18,1421733.49,100.0,Jessica
-Irapuato,2026-12,6,504000.53,100.0,Jessica
+Irapuato,2026-11,18,1421733.49,99.7,Jessica
+Irapuato,2026-12,8,709125.97,100.0,Jessica
 Morelia,2026-07,25,2182398.63,86.0,Jessica
 Morelia,2026-08,27,2405798.23,78.8,Jessica
-Morelia,2026-09,29,2279535.05,83.2,Jessica
-Morelia,2026-10,37,2993001.33,84.5,Jessica
+Morelia,2026-09,29,2279535.05,81.9,Jessica
+Morelia,2026-10,37,2993001.33,82.6,Jessica
 Morelia,2026-11,25,2259924.51,93.4,Jessica
-Morelia,2026-12,8,626826.77,100.0,Jessica
+Morelia,2026-12,9,687358.08,100.0,Jessica
 Salamanca,2026-07,47,6084053.82,82.1,Jessica
-Salamanca,2026-08,53,6892247.32,78.3,Jessica
-Salamanca,2026-09,47,5688412.13,89.5,Jessica
+Salamanca,2026-08,53,6892247.32,77.8,Jessica
+Salamanca,2026-09,47,5688412.13,90.1,Jessica
 Salamanca,2026-10,41,5952204.47,94.5,Jessica
 Salamanca,2026-11,48,5929512.98,100.0,Jessica
-Salamanca,2026-12,20,2140263.44,100.0,Jessica
+Salamanca,2026-12,22,2286735.44,100.0,Jessica
 TOTAL,2026-07,129,13638087.5,84.4,Jessica
-TOTAL,2026-08,119,13366088.06,79.2,Jessica
+TOTAL,2026-08,119,13366088.06,79.0,Jessica
 TOTAL,2026-09,107,10797472.99,88.5,Jessica
-TOTAL,2026-10,116,13054373.63,92.9,Jessica
+TOTAL,2026-10,116,13054373.63,92.4,Jessica
 TOTAL,2026-11,105,10772732.6,98.6,Jessica
-TOTAL,2026-12,38,3705878.9,100.0,Jessica
+TOTAL,2026-12,43,4118007.65,100.0,Jessica
 Pachuca,2026-07,16,1003886.82,85.6,Marisol
-Pachuca,2026-08,12,862629.32,94.2,Marisol
+Pachuca,2026-08,12,862629.32,93.7,Marisol
 Pachuca,2026-09,6,435614.84,100.0,Marisol
 Pachuca,2026-10,16,960615.25,95.4,Marisol
 Pachuca,2026-11,10,786109.97,100.0,Marisol
-Pachuca,2026-12,3,159761.38,100.0,Marisol
+Pachuca,2026-12,4,260076.05,100.0,Marisol
 Valle de Toluca,2026-07,33,2103991.77,89.0,Marisol
 Valle de Toluca,2026-08,35,2281603.39,81.1,Marisol
 Valle de Toluca,2026-09,22,1341346.44,91.0,Marisol
-Valle de Toluca,2026-10,20,1475218.22,95.8,Marisol
+Valle de Toluca,2026-10,20,1475218.22,95.9,Marisol
 Valle de Toluca,2026-11,23,1600651.21,100.0,Marisol
 Valle de Toluca,2026-12,8,490163.95,100.0,Marisol
 Zinacantepec,2026-07,24,1956643.13,92.8,Marisol
-Zinacantepec,2026-08,20,2178328.26,92.9,Marisol
+Zinacantepec,2026-08,20,2178328.26,93.7,Marisol
 Zinacantepec,2026-09,18,1703447.52,98.6,Marisol
 Zinacantepec,2026-10,23,2265455.57,98.0,Marisol
 Zinacantepec,2026-11,15,1405573.65,100.0,Marisol
 Zinacantepec,2026-12,7,528356.91,100.0,Marisol
 TOTAL,2026-07,73,5064521.72,89.8,Marisol
-TOTAL,2026-08,67,5322560.97,88.1,Marisol
+TOTAL,2026-08,67,5322560.97,88.3,Marisol
 TOTAL,2026-09,46,3480408.8,95.8,Marisol
 TOTAL,2026-10,59,4701289.04,96.8,Marisol
 TOTAL,2026-11,48,3792334.83,100.0,Marisol
-TOTAL,2026-12,18,1178282.24,100.0,Marisol
+TOTAL,2026-12,19,1278596.91,100.0,Marisol
